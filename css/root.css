@@ -1,0 +1,331 @@
+/* =========================================
+   ORBIT - ROOT & COLOR THEMES
+   Five themes: Premium, Night, Dark,
+   Modern and Aurora
+========================================= */
+
+:root {
+    /* Fonts (with safe fallbacks while the web fonts load) */
+    --font-en: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-ar: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+
+    /* Layout */
+    --container-width: 1440px;
+    --header-height: 82px;
+
+    /* Radius */
+    --radius-xs: 8px;
+    --radius-sm: 12px;
+    --radius-md: 18px;
+    --radius-lg: 24px;
+    --radius-xl: 30px;
+    --radius-pill: 999px;
+
+    /* Spacing */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+
+    /* Transitions */
+    --transition-fast: 0.18s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.45s ease;
+
+    /* Shadows */
+    --shadow-sm: 0 3px 12px var(--shadow-color);
+    --shadow-md: 0 8px 25px var(--shadow-color);
+    --shadow-lg: 0 16px 45px var(--shadow-color);
+    --shadow-card: 0 5px 22px var(--shadow-color);
+    --shadow-hover: 0 15px 35px var(--shadow-color);
+
+    /* Common */
+    --header-blur: blur(18px);
+
+    --button-primary-text: #ffffff;
+}
+
+
+/* =========================================
+   THEME 1 - PREMIUM (default)
+   Mist White, Navy & Copper
+   Also applies when data-theme is missing
+========================================= */
+
+:root,
+[data-theme="violet-light"] {
+    color-scheme: light;
+
+    --bg: #eef1f5;
+    --bg-secondary: #e2e7ee;
+
+    --surface: #ffffff;
+    --surface-secondary: #f6f8fb;
+    --surface-hover: #e7ecf3;
+
+    --text: #0f172a;
+    --text-secondary: #3e4c63;
+    --text-muted: #5b6b82;
+
+    --border: #cfd8e3;
+
+    --primary: #14365d;
+    --primary-hover: #0d2542;
+    --primary-soft: #dce7f5;
+
+    --accent: #c86d2d;
+    --accent-soft: #fbe8d8;
+
+    --header-bg: rgba(255, 255, 255, 0.92);
+
+    --gradient-main: linear-gradient(135deg, #0d2542, #1e4e85);
+    --gradient-secondary: linear-gradient(135deg, #a8541c, #e0823d);
+    --gradient-welcome: linear-gradient(125deg, #dce7f5, #fbe8d8);
+
+    --button-primary-bg: linear-gradient(135deg, #0d2542, #1e4e85);
+
+    --card-blue: linear-gradient(145deg, #dde8f6, #c6d8ef);
+    --card-purple: linear-gradient(145deg, #e3e6f2, #cfd5e8);
+    --card-green: linear-gradient(145deg, #dfece8, #c7ded7);
+    --card-orange: linear-gradient(145deg, #f8ebe0, #efd8c2);
+    --card-pink: linear-gradient(145deg, #efe7e6, #e1d4d2);
+    --card-teal: linear-gradient(145deg, #dcebed, #c2dce0);
+
+    --shadow-color: rgba(15, 23, 42, 0.1);
+    --scrollbar-thumb: #aebbc9;
+    --scrollbar-track: #e2e7ee;
+    --selection-text: #ffffff;
+
+    --icon-color: #b08d57;
+}
+
+
+/* =========================================
+   THEME 2 - NIGHT
+   Deep Navy & Electric Blue
+========================================= */
+
+[data-theme="emerald-light"] {
+    color-scheme: dark;
+
+    --bg: #101827;
+    --bg-secondary: #17243a;
+
+    --surface: #1c2b42;
+    --surface-secondary: #233650;
+    --surface-hover: #2b4260;
+
+    --text: #edf5ff;
+    --text-secondary: #b8cbe3;
+    --text-muted: #8299b5;
+
+    --border: #304762;
+
+    --primary: #579bff;
+    --primary-hover: #78b0ff;
+    --primary-soft: #263f65;
+
+    --accent: #48d6d0;
+    --accent-soft: #204b53;
+
+    --header-bg: rgba(16, 24, 39, 0.91);
+
+    --gradient-main: linear-gradient(135deg, #3979e8, #36c6d9);
+    --gradient-secondary: linear-gradient(135deg, #387fae, #48d6d0);
+    --gradient-welcome: linear-gradient(125deg, #1d3455, #253d61);
+
+    --button-primary-bg: linear-gradient(135deg, #2f63c9, #1b7fa6);
+
+    --card-blue: linear-gradient(145deg, #243d63, #315486);
+    --card-purple: linear-gradient(145deg, #39345f, #51477e);
+    --card-green: linear-gradient(145deg, #204c4b, #286a63);
+    --card-orange: linear-gradient(145deg, #60442f, #805638);
+    --card-pink: linear-gradient(145deg, #57384e, #75445f);
+    --card-teal: linear-gradient(145deg, #204d59, #286b76);
+
+    --shadow-color: rgba(0, 0, 0, 0.3);
+    --scrollbar-thumb: #466386;
+    --scrollbar-track: #17243a;
+    --selection-text: #ffffff;
+
+    --icon-color: #60a5fa;
+}
+
+
+/* =========================================
+   THEME 3 - DARK
+   Charcoal & Royal Violet
+========================================= */
+
+[data-theme="emerald-dark"] {
+    color-scheme: dark;
+
+    --bg: #17151f;
+    --bg-secondary: #211e2d;
+
+    --surface: #292536;
+    --surface-secondary: #332e43;
+    --surface-hover: #403853;
+
+    --text: #f4f0ff;
+    --text-secondary: #c9c0df;
+    --text-muted: #968bab;
+
+    --border: #464057;
+
+    --primary: #a78bfa;
+    --primary-hover: #bea9ff;
+    --primary-soft: #40345f;
+
+    --accent: #e6a8ff;
+    --accent-soft: #4b3558;
+
+    --header-bg: rgba(25, 22, 34, 0.92);
+
+    --gradient-main: linear-gradient(135deg, #7954d8, #b17be9);
+    --gradient-secondary: linear-gradient(135deg, #a45cbb, #e6a8ff);
+    --gradient-welcome: linear-gradient(125deg, #34284f, #49324f);
+
+    --button-primary-bg: linear-gradient(135deg, #6a45c9, #8a55cc);
+
+    --card-blue: linear-gradient(145deg, #303c5b, #3d5077);
+    --card-purple: linear-gradient(145deg, #44345e, #5b427c);
+    --card-green: linear-gradient(145deg, #29483e, #365d4d);
+    --card-orange: linear-gradient(145deg, #59402f, #75513c);
+    --card-pink: linear-gradient(145deg, #57374e, #754b68);
+    --card-teal: linear-gradient(145deg, #29494d, #37636a);
+
+    --shadow-color: rgba(0, 0, 0, 0.32);
+    --scrollbar-thumb: #615476;
+    --scrollbar-track: #211e2d;
+    --selection-text: #ffffff;
+
+    --icon-color: #a78bfa;
+}
+
+
+/* =========================================
+   THEME 4 - MODERN
+   Ice Blue & Fresh Turquoise
+========================================= */
+
+[data-theme="rose-light"] {
+    color-scheme: light;
+
+    --bg: #eff6fb;
+    --bg-secondary: #e1edf5;
+
+    --surface: #ffffff;
+    --surface-secondary: #f5faff;
+    --surface-hover: #e8f3fa;
+
+    --text: #193448;
+    --text-secondary: #48677d;
+    --text-muted: #587283;
+
+    --border: #d7e6ef;
+
+    --primary: #2589b8;
+    --primary-hover: #176e99;
+    --primary-soft: #d8eff9;
+
+    --accent: #20b6a6;
+    --accent-soft: #d8f4ee;
+
+    --header-bg: rgba(255, 255, 255, 0.91);
+
+    --gradient-main: linear-gradient(135deg, #2589c9, #29c2b5);
+    --gradient-secondary: linear-gradient(135deg, #268da9, #52cfc1);
+    --gradient-welcome: linear-gradient(125deg, #dcefff, #d9f5ef);
+
+    --button-primary-bg: linear-gradient(135deg, #1c6fa3, #147d73);
+
+    --card-blue: linear-gradient(145deg, #dceeff, #cce4f9);
+    --card-purple: linear-gradient(145deg, #eee7fb, #ded4f3);
+    --card-green: linear-gradient(145deg, #dcf3e8, #c9eadb);
+    --card-orange: linear-gradient(145deg, #fff0df, #fbe2c8);
+    --card-pink: linear-gradient(145deg, #fce8f0, #f5d9e7);
+    --card-teal: linear-gradient(145deg, #d9f3f0, #c4e9e4);
+
+    --shadow-color: rgba(38, 101, 130, 0.1);
+    --scrollbar-thumb: #a7cbd9;
+    --scrollbar-track: #e3eff5;
+    --selection-text: #ffffff;
+
+    --icon-color: #0891b2;
+}
+
+
+/* =========================================
+   THEME 5 - AURORA
+   Emerald, Mint & Sky Blue
+========================================= */
+
+[data-theme="sunset-dark"] {
+    color-scheme: dark;
+
+    --bg: #101d1b;
+    --bg-secondary: #172b28;
+
+    --surface: #1c3530;
+    --surface-secondary: #24433d;
+    --surface-hover: #2d554b;
+
+    --text: #edfff8;
+    --text-secondary: #b9ded1;
+    --text-muted: #83aa9b;
+
+    --border: #355d51;
+
+    --primary: #51d6a5;
+    --primary-hover: #75e8bd;
+    --primary-soft: #285b4a;
+
+    --accent: #66baff;
+    --accent-soft: #254b67;
+
+    --header-bg: rgba(16, 29, 27, 0.92);
+
+    --gradient-main: linear-gradient(135deg, #16a77c, #4bd6bd);
+    --gradient-secondary: linear-gradient(135deg, #398cc9, #66c6e8);
+    --gradient-welcome: linear-gradient(125deg, #204b3e, #20465a);
+
+    --button-primary-bg: linear-gradient(135deg, #0d7d5e, #1a7396);
+
+    --card-blue: linear-gradient(145deg, #23465d, #2d6380);
+    --card-purple: linear-gradient(145deg, #40385d, #574a79);
+    --card-green: linear-gradient(145deg, #205343, #2b7055);
+    --card-orange: linear-gradient(145deg, #59432e, #785b37);
+    --card-pink: linear-gradient(145deg, #53384b, #70465e);
+    --card-teal: linear-gradient(145deg, #205b56, #2c786e);
+
+    --shadow-color: rgba(0, 0, 0, 0.28);
+    --scrollbar-thumb: #477d6c;
+    --scrollbar-track: #172b28;
+    --selection-text: #10271f;
+
+    --icon-color: #34d399;
+}
+
+
+/* =========================================
+   GLOBAL COMPONENT VARIABLES
+   (they follow the active theme)
+========================================= */
+
+:root {
+    --card-background: var(--surface);
+    --card-border: var(--border);
+    --card-text: var(--text);
+
+    --input-background: var(--surface-secondary);
+    --input-border: var(--border);
+
+    --tooltip-background: var(--text);
+    --tooltip-text: var(--bg);
+}

@@ -1,0 +1,33 @@
+/* =========================================
+   ORBIT - RESPONSIVE
+   The header, navigation, welcome and
+   dashboard breakpoints (1350 / 1250 / 1200 /
+   760 / 540 / 480) live in features.css.
+
+   Use this file for the rules of NEW pages
+   and components, so they don't get mixed
+   with the header code.
+   Load order: normalize, root, features,
+   responsive, animations.
+========================================= */
+
+/* ---------------------------------
+   Tablets (up to 1200px)
+--------------------------------- */
+@media (max-width: 1200px) {
+    /* page-specific rules go here */
+}
+
+/* ---------------------------------
+   Phones (up to 760px)
+--------------------------------- */
+@media (max-width: 760px) {
+    /* page-specific rules go here */
+}
+
+/* ---------------------------------
+   Small phones (up to 480px)
+--------------------------------- */
+@media (max-width: 480px) {
+    /* page-specific rules go here */
+}

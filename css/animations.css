@@ -1,0 +1,171 @@
+/* =========================================
+   ORBIT - ANIMATIONS
+   Load LAST.
+   Rule: entry animations use "backwards" so
+   no transform / filter is left on the element
+   afterwards (it would break fixed elements
+   and create extra stacking contexts).
+========================================= */
+
+
+/* =========================================
+   1. PAGE INTRO (on <main>, not on <body>)
+========================================= */
+
+@keyframes orbitPageIntro {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+}
+
+.main-content {
+    animation: orbitPageIntro 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+
+/* =========================================
+   2. WELCOME SECTION
+========================================= */
+
+@keyframes orbitWelcome {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+}
+
+.welcome-content {
+    animation: orbitWelcome 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s backwards;
+}
+
+.welcome-date {
+    animation: orbitWelcome 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.3s backwards;
+}
+
+
+/* =========================================
+   3. DECORATIVE FLOAT
+========================================= */
+
+@keyframes orbitFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+.orbit-float {
+    animation: orbitFloat 4s ease-in-out infinite;
+}
+
+
+/* =========================================
+   4. SCROLL REVEAL
+   JS: add class "reveal" to an element, then
+   add "is-visible" when it enters the screen.
+   The "js" class is added on <html> by the
+   inline script in <head>, so without JS
+   everything stays visible.
+========================================= */
+
+@keyframes orbitReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+}
+
+.js .reveal:not(.is-visible) {
+    opacity: 0;
+}
+
+.reveal.is-visible {
+    animation: orbitReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+/* Small stagger for items inside a grid */
+.today-grid > .reveal:nth-child(2) { animation-delay: 0.08s; }
+.today-grid > .reveal:nth-child(3) { animation-delay: 0.16s; }
+.today-grid > .reveal:nth-child(4) { animation-delay: 0.24s; }
+.today-grid > .reveal:nth-child(5) { animation-delay: 0.32s; }
+.today-grid > .reveal:nth-child(6) { animation-delay: 0.4s; }
+
+
+/* =========================================
+   5. PAGE EXIT
+   JS: add "page-exit" to <main>, then go to
+   the next page after ~300ms.
+========================================= */
+
+@keyframes orbitPageExit {
+    to {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+}
+
+.page-exit {
+    animation: orbitPageExit 0.3s ease forwards;
+}
+
+
+/* =========================================
+   6. LOADING SPINNER
+========================================= */
+
+@keyframes orbitSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.orbit-spinner {
+    animation: orbitSpin 0.8s linear infinite;
+}
+
+
+/* =========================================
+   7. LOADING PULSE
+========================================= */
+
+@keyframes orbitPulse {
+    0%,
+    100% {
+        opacity: 0.65;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+.orbit-loading {
+    animation: orbitPulse 1.6s ease-in-out infinite;
+}
+
+
+/* =========================================
+   8. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    /* Never leave content hidden for these users */
+    .js .reveal:not(.is-visible) {
+        opacity: 1;
+    }
+}
