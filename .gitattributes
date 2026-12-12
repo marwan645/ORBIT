@@ -1,0 +1,2 @@
+# Normalize line endings (removes the "LF will be replaced by CRLF" warnings)
+* text=auto
