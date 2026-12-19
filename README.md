@@ -134,10 +134,6 @@ Suggestions, bug reports, and contributions are welcome.
 
 Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-## Author
-
-**Marwan** · [GitHub profile](https://github.com/marwan645)
-
 ## License
 
 This project is released under the [MIT License](LICENSE).
