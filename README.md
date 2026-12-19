@@ -70,7 +70,7 @@ Design goals:
 
 ## Project status
 
-ORBIT is in **early development (v0.1, UI foundation)**.
+ORBIT is an **active work-in-progress project under development**. The current version is an early UI foundation (v0.1), and development is ongoing.
 
 | Area | State |
 |------|-------|
@@ -81,7 +81,7 @@ ORBIT is in **early development (v0.1, UI foundation)**.
 | Theme switcher, language switcher, live clock, mobile menu logic (JavaScript) | In progress |
 | Inner pages (tasks, planner, habits, ...) | Planned |
 
-The page is currently a static interface. Interactive behavior arrives with the JavaScript files listed in the [roadmap](#roadmap).
+The current homepage is primarily a static UI foundation. Interactive behavior and additional pages are being developed incrementally as part of the project roadmap. This is expected at the current development stage.
 
 ## Features
 
@@ -122,7 +122,7 @@ If `data-theme` is missing or invalid, the Premium theme is used.
 
 ## Planned pages
 
-The navigation already links to every page below. They are created step by step.
+These are planned destinations for the navigation. Pages will be added incrementally; links to unfinished destinations may not be available yet.
 
 | Group | Pages |
 |-------|-------|
@@ -318,12 +318,16 @@ Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 Example: `feat: add theme switcher`
 
-## Known limitations
+## Development notes
 
-- The JavaScript files referenced by `index.html` are not written yet, so buttons, menus on touch screens, and the theme and language switchers do not work.
-- Links to inner pages lead to a 404 until those pages are created.
-- Only English and Arabic text exist, although 11 languages appear in the language menu.
-- `data-theme` values use legacy names (see [Color themes](#color-themes)).
+ORBIT is actively being built. The items below describe planned work, not unexpected defects in a finished release:
+
+- JavaScript behavior for theme and language selection, live time, and shared navigation is still in progress.
+- Inner pages are planned and will be added incrementally; some navigation destinations may remain unavailable until their pages are implemented.
+- English and Arabic are currently supported; additional language options are planned.
+- Internal `data-theme` values retain legacy identifiers for now. They will be updated consistently across the project in a dedicated change.
+
+These limitations are intentional for the current development stage and do not change the existing visual direction.
 
 ## Author
 
