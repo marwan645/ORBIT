@@ -1,13 +1,11 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr" data-theme="violet-light">
-
 <head>
     <!-- ==================== PAGE METADATA ==================== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="ORBIT - Organize your time, reach your goals, build better habits, improve every day, and thrive in life.">
     <meta name="theme-color" content="#eef1f5">
-
     <title>ORBIT | Time &amp; Habits Dashboard</title>
 
     <!-- ==================== FAVICON ==================== -->
@@ -18,7 +16,6 @@
         (function () {
             var d = document.documentElement;
             d.classList.add('js');
-
             try {
                 var themes = [
                     'violet-light',
@@ -27,14 +24,11 @@
                     'rose-light',
                     'sunset-dark'
                 ];
-
                 var theme = localStorage.getItem('theme');
                 var lang = localStorage.getItem('language');
-
                 if (theme && themes.indexOf(theme) > -1) {
                     d.setAttribute('data-theme', theme);
                 }
-
                 if (lang) {
                     d.setAttribute('lang', lang);
                     d.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
@@ -58,7 +52,6 @@
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/animations.css">
 </head>
-
 <body>
     <!-- Skip Navigation -->
     <a href="#mainContent" class="skip-link" data-i18n="skipToContent" data-en="Skip to main content" data-ar="تخطَّ إلى المحتوى الرئيسي">Skip to main content</a>
@@ -71,7 +64,6 @@
                 <span class="brand-icon">
                     <img src="images/logo.svg" alt="" width="42" height="42">
                 </span>
-
                 <span class="brand-name">OR<span>BIT</span></span>
             </a>
 
@@ -82,6 +74,7 @@
 
             <!-- Main Navigation -->
             <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+
                 <!-- Productivity Dropdown -->
                 <div class="nav-item has-dropdown">
                     <button class="nav-link dropdown-trigger" id="productivityTrigger" type="button" aria-expanded="false" aria-controls="productivityMenu">
@@ -89,46 +82,22 @@
                         <span data-i18n="productivity" data-en="Productivity" data-ar="الإنتاجية">Productivity</span>
                         <i class="icon fa-solid fa-chevron-down dropdown-arrow" aria-hidden="true"></i>
                     </button>
-
                     <div class="dropdown-menu" id="productivityMenu" aria-labelledby="productivityTrigger">
                         <a href="pages/tasks.html" class="dropdown-link">
                             <i class="icon fa-solid fa-list-check" aria-hidden="true"></i>
                             <span data-i18n="tasks" data-en="Tasks" data-ar="المهام">Tasks</span>
                         </a>
-
                         <a href="pages/planner.html" class="dropdown-link">
                             <i class="icon fa-solid fa-calendar-days" aria-hidden="true"></i>
                             <span data-i18n="planner" data-en="Planner" data-ar="المخطط">Planner</span>
                         </a>
-
-                        <a href="pages/weekly-planner.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-calendar-week" aria-hidden="true"></i>
-                            <span data-i18n="weeklyPlanner" data-en="Weekly Planner" data-ar="المخطط الأسبوعي">Weekly Planner</span>
+                        <a href="pages/focus-center.html" class="dropdown-link">
+                            <i class="icon fa-solid fa-bullseye" aria-hidden="true"></i>
+                            <span data-i18n="focusCenter" data-en="Focus Center" data-ar="مركز التركيز">Focus Center</span>
                         </a>
-
-                        <a href="pages/calendar.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-calendar" aria-hidden="true"></i>
-                            <span data-i18n="calendar" data-en="Calendar" data-ar="التقويم">Calendar</span>
-                        </a>
-
-                        <a href="pages/focus.html" class="dropdown-link">
+                        <a href="pages/time-tools.html" class="dropdown-link">
                             <i class="icon fa-solid fa-stopwatch" aria-hidden="true"></i>
-                            <span data-i18n="focusSessions" data-en="Focus Sessions" data-ar="جلسات التركيز">Focus Sessions</span>
-                        </a>
-
-                        <a href="pages/pomodoro.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-hourglass-half" aria-hidden="true"></i>
-                            <span data-i18n="pomodoro" data-en="Pomodoro" data-ar="بومودورو">Pomodoro</span>
-                        </a>
-
-                        <a href="pages/stopwatch.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-stopwatch-20" aria-hidden="true"></i>
-                            <span data-i18n="stopwatch" data-en="Stopwatch" data-ar="ساعة الإيقاف">Stopwatch</span>
-                        </a>
-
-                        <a href="pages/countdown.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-clock" aria-hidden="true"></i>
-                            <span data-i18n="countdown" data-en="Countdown" data-ar="العد التنازلي">Countdown</span>
+                            <span data-i18n="timeTools" data-en="Time Tools" data-ar="أدوات الوقت">Time Tools</span>
                         </a>
                     </div>
                 </div>
@@ -140,31 +109,22 @@
                         <span data-i18n="growth" data-en="Growth" data-ar="التطور">Growth</span>
                         <i class="icon fa-solid fa-chevron-down dropdown-arrow" aria-hidden="true"></i>
                     </button>
-
                     <div class="dropdown-menu" id="growthMenu" aria-labelledby="growthTrigger">
                         <a href="pages/goals.html" class="dropdown-link">
                             <i class="icon fa-solid fa-bullseye" aria-hidden="true"></i>
                             <span data-i18n="goals" data-en="Goals" data-ar="الأهداف">Goals</span>
                         </a>
-
                         <a href="pages/habits.html" class="dropdown-link">
                             <i class="icon fa-solid fa-repeat" aria-hidden="true"></i>
                             <span data-i18n="habits" data-en="Habits" data-ar="العادات">Habits</span>
                         </a>
-
                         <a href="pages/challenges.html" class="dropdown-link">
                             <i class="icon fa-solid fa-trophy" aria-hidden="true"></i>
                             <span data-i18n="challenges" data-en="Challenges" data-ar="التحديات">Challenges</span>
                         </a>
-
-                        <a href="pages/statistics.html" class="dropdown-link">
+                        <a href="pages/insights.html" class="dropdown-link">
                             <i class="icon fa-solid fa-chart-pie" aria-hidden="true"></i>
-                            <span data-i18n="statistics" data-en="Statistics" data-ar="الإحصائيات">Statistics</span>
-                        </a>
-
-                        <a href="pages/achievements.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-medal" aria-hidden="true"></i>
-                            <span data-i18n="achievements" data-en="Achievements" data-ar="الإنجازات">Achievements</span>
+                            <span data-i18n="insights" data-en="Insights" data-ar="الرؤى والإحصائيات">Insights</span>
                         </a>
                     </div>
                 </div>
@@ -176,33 +136,19 @@
                         <span data-i18n="lifestyle" data-en="Lifestyle" data-ar="نمط الحياة">Lifestyle</span>
                         <i class="icon fa-solid fa-chevron-down dropdown-arrow" aria-hidden="true"></i>
                     </button>
-
                     <div class="dropdown-menu" id="lifestyleMenu" aria-labelledby="lifestyleTrigger">
                         <a href="pages/daily-routine.html" class="dropdown-link">
                             <i class="icon fa-solid fa-calendar-day" aria-hidden="true"></i>
                             <span data-i18n="dailyRoutine" data-en="Daily Routine" data-ar="الروتين اليومي">Daily Routine</span>
                         </a>
-
                         <a href="pages/wellbeing.html" class="dropdown-link">
                             <i class="icon fa-solid fa-spa" aria-hidden="true"></i>
                             <span data-i18n="wellbeing" data-en="Wellbeing" data-ar="الصحة والراحة">Wellbeing</span>
                         </a>
-
-                        <a href="pages/sleep-tracker.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-moon" aria-hidden="true"></i>
-                            <span data-i18n="sleepTracker" data-en="Sleep Tracker" data-ar="متابعة النوم">Sleep Tracker</span>
+                        <a href="pages/health-trackers.html" class="dropdown-link">
+                            <i class="icon fa-solid fa-heart-pulse" aria-hidden="true"></i>
+                            <span data-i18n="healthTrackers" data-en="Health Trackers" data-ar="متابعة الصحة">Health Trackers</span>
                         </a>
-
-                        <a href="pages/water-tracker.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-droplet" aria-hidden="true"></i>
-                            <span data-i18n="waterTracker" data-en="Water Tracker" data-ar="متابعة شرب المياه">Water Tracker</span>
-                        </a>
-
-                        <a href="pages/mood-tracker.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-face-smile" aria-hidden="true"></i>
-                            <span data-i18n="moodTracker" data-en="Mood Tracker" data-ar="متابعة الحالة المزاجية">Mood Tracker</span>
-                        </a>
-
                         <a href="pages/journal.html" class="dropdown-link">
                             <i class="icon fa-solid fa-book-open" aria-hidden="true"></i>
                             <span data-i18n="personalJournal" data-en="Personal Journal" data-ar="المذكرات الشخصية">Personal Journal</span>
@@ -217,28 +163,19 @@
                         <span data-i18n="explore" data-en="Explore" data-ar="استكشف">Explore</span>
                         <i class="icon fa-solid fa-chevron-down dropdown-arrow" aria-hidden="true"></i>
                     </button>
-
                     <div class="dropdown-menu" id="exploreMenu" aria-labelledby="exploreTrigger">
                         <a href="pages/world-clock.html" class="dropdown-link">
                             <i class="icon fa-solid fa-earth-americas" aria-hidden="true"></i>
                             <span data-i18n="worldClock" data-en="World Clock" data-ar="الساعة العالمية">World Clock</span>
                         </a>
-
-                        <a href="pages/time-converter.html" class="dropdown-link">
-                            <i class="icon fa-solid fa-right-left" aria-hidden="true"></i>
-                            <span data-i18n="timeConverter" data-en="Time Converter" data-ar="محول الوقت">Time Converter</span>
-                        </a>
-
-                        <a href="pages/date-calculator.html" class="dropdown-link">
+                        <a href="pages/time-date-tools.html" class="dropdown-link">
                             <i class="icon fa-solid fa-calculator" aria-hidden="true"></i>
-                            <span data-i18n="dateCalculator" data-en="Date Calculator" data-ar="حاسبة التواريخ">Date Calculator</span>
+                            <span data-i18n="timeDateTools" data-en="Time &amp; Date Tools" data-ar="أدوات الوقت والتاريخ">Time &amp; Date Tools</span>
                         </a>
-
                         <a href="pages/quotes.html" class="dropdown-link">
                             <i class="icon fa-solid fa-quote-left" aria-hidden="true"></i>
                             <span data-i18n="inspiration" data-en="Inspiration" data-ar="الإلهام">Inspiration</span>
                         </a>
-
                         <a href="pages/tips-guides.html" class="dropdown-link">
                             <i class="icon fa-solid fa-lightbulb" aria-hidden="true"></i>
                             <span data-i18n="tipsGuides" data-en="Tips &amp; Guides" data-ar="نصائح وإرشادات">Tips &amp; Guides</span>
@@ -257,7 +194,6 @@
                     <a href="pages/login.html" class="login-link">
                         <span data-i18n="login" data-en="Login" data-ar="دخول">Login</span>
                     </a>
-
                     <a href="pages/signup.html" class="signup-btn">
                         <span data-i18n="signUp" data-en="Sign Up" data-ar="حساب جديد">Sign Up</span>
                     </a>
@@ -269,7 +205,6 @@
                 <!-- Live Clock -->
                 <div class="live-clock-badge">
                     <i class="icon fa-regular fa-clock" aria-hidden="true"></i>
-
                     <div class="clock-content">
                         <span id="liveClock">00:00:00</span>
                         <small id="timezoneLabel" data-i18n="localTime" data-en="Local Time" data-ar="التوقيت المحلي">Local Time</small>
@@ -286,30 +221,24 @@
                     <button class="header-action-btn" id="themeToggle" type="button" aria-label="Choose theme" aria-expanded="false" aria-controls="themeMenu">
                         <i class="icon fa-solid fa-palette" aria-hidden="true"></i>
                     </button>
-
                     <div class="tool-menu theme-menu" id="themeMenu">
                         <p class="tool-menu-title" data-i18n="chooseTheme" data-en="Choose Theme" data-ar="اختر المظهر">Choose Theme</p>
-
                         <button type="button" data-theme-choice="violet-light">
                             <span class="theme-color premium-color" aria-hidden="true"></span>
                             <span data-i18n="premiumTheme" data-en="Premium" data-ar="فاخر">Premium</span>
                         </button>
-
                         <button type="button" data-theme-choice="emerald-light">
                             <span class="theme-color night-color" aria-hidden="true"></span>
                             <span data-i18n="nightTheme" data-en="Night" data-ar="ليلي">Night</span>
                         </button>
-
                         <button type="button" data-theme-choice="emerald-dark">
                             <span class="theme-color dark-color" aria-hidden="true"></span>
                             <span data-i18n="darkTheme" data-en="Dark" data-ar="داكن">Dark</span>
                         </button>
-
                         <button type="button" data-theme-choice="rose-light">
                             <span class="theme-color modern-color" aria-hidden="true"></span>
                             <span data-i18n="modernTheme" data-en="Modern" data-ar="عصري">Modern</span>
                         </button>
-
                         <button type="button" data-theme-choice="sunset-dark">
                             <span class="theme-color aurora-color" aria-hidden="true"></span>
                             <span data-i18n="auroraTheme" data-en="Aurora" data-ar="أورورا">Aurora</span>
@@ -323,7 +252,6 @@
                         <i class="icon fa-solid fa-globe" aria-hidden="true"></i>
                         <span id="currentLanguage">EN</span>
                     </button>
-
                     <div class="tool-menu" id="languageMenu" aria-labelledby="languageToggle">
                         <button type="button" data-language-choice="en" lang="en"><span class="icon">EN</span> English</button>
                         <button type="button" data-language-choice="ar" lang="ar"><span class="icon">AR</span> العربية</button>
@@ -349,7 +277,6 @@
                     <a href="pages/login.html" class="login-link">
                         <span data-i18n="login" data-en="Login" data-ar="دخول">Login</span>
                     </a>
-
                     <a href="pages/signup.html" class="signup-btn">
                         <span data-i18n="signUp" data-en="Sign Up" data-ar="حساب جديد">Sign Up</span>
                     </a>
@@ -366,13 +293,11 @@
                 <!-- Welcome Text -->
                 <div class="welcome-content">
                     <span class="welcome-greeting" data-i18n="personalSpace" data-en="YOUR PERSONAL SPACE" data-ar="مساحتك الشخصية">YOUR PERSONAL SPACE</span>
-
                     <h1 class="welcome-title">
                         <span id="welcomeGreeting" data-en="Welcome to" data-ar="أهلاً بك في">Welcome to</span>
                         <span id="welcomeUserName" class="welcome-user-name" hidden></span>
                         <span class="gradient-text">ORBIT</span>
                     </h1>
-
                     <p data-i18n="welcomeMessage" data-keep-html data-en="Organize your time, Reach your goals, Build better habits, Improve every day, and Thrive in life." data-ar="نظّم وقتك، حقّق أهدافك، ابنِ عادات أفضل، طوّر نفسك كل يوم، وازدهر في حياتك.">
                         <span class="orbit-letter">O</span>rganize your time,
                         <span class="orbit-letter">R</span>each your goals,
@@ -388,7 +313,6 @@
                             <div class="welcome-info-icon">
                                 <i class="fa-regular fa-calendar-days" aria-hidden="true"></i>
                             </div>
-
                             <div class="welcome-info-content">
                                 <span class="date-label" data-en="TODAY'S DATE" data-ar="تاريخ اليوم">TODAY'S DATE</span>
                                 <time id="currentDate">Loading date...</time>
@@ -401,28 +325,15 @@
                                 <div class="welcome-info-icon">
                                     <i class="fa-solid fa-chart-simple" aria-hidden="true"></i>
                                 </div>
-
                                 <div class="welcome-info-content">
                                     <span class="date-label" data-en="DAILY PROGRESS" data-ar="التقدم اليومي">DAILY PROGRESS</span>
                                     <strong id="dailyProgressPercentage">0% <span data-en="Complete" data-ar="مكتمل">Complete</span></strong>
                                 </div>
                             </div>
-
-                            <div
-                                class="daily-progress-bar"
-                                id="dailyProgressBar"
-                                role="progressbar"
-                                aria-label="Daily task completion progress"
-                                aria-valuemin="0"
-                                aria-valuemax="100"
-                                aria-valuenow="0"
-                            >
+                            <div class="daily-progress-bar" id="dailyProgressBar" role="progressbar" aria-label="Daily task completion progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
                                 <div class="daily-progress-fill" id="dailyProgressFill" style="width: 0%"></div>
                             </div>
-
-                            <span class="daily-progress-count" id="dailyProgressCount">
-                                0 / 0 Tasks
-                            </span>
+                            <span class="daily-progress-count" id="dailyProgressCount">0 / 0 Tasks</span>
                         </div>
                     </div>
                 </div>
@@ -445,15 +356,12 @@
                         <a href="pages/tasks.html" class="orbit-node orbit-node-tasks" aria-label="Open Tasks" data-tooltip-en="Tasks" data-tooltip-ar="المهام">
                             <i class="fa-solid fa-list-check" aria-hidden="true"></i>
                         </a>
-
-                        <a href="pages/focus.html" class="orbit-node orbit-node-focus" aria-label="Open Focus" data-tooltip-en="Focus" data-tooltip-ar="التركيز">
+                        <a href="pages/focus-center.html" class="orbit-node orbit-node-focus" aria-label="Open Focus" data-tooltip-en="Focus" data-tooltip-ar="التركيز">
                             <i class="fa-solid fa-stopwatch" aria-hidden="true"></i>
                         </a>
-
                         <a href="pages/goals.html" class="orbit-node orbit-node-goals" aria-label="Open Goals" data-tooltip-en="Goals" data-tooltip-ar="الأهداف">
                             <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
                         </a>
-
                         <a href="pages/habits.html" class="orbit-node orbit-node-habits" aria-label="Open Habits" data-tooltip-en="Habits" data-tooltip-ar="العادات">
                             <i class="fa-solid fa-repeat" aria-hidden="true"></i>
                         </a>
@@ -467,7 +375,6 @@
                         <!-- Focus Statistics Card -->
                         <div class="hero-focus-card">
                             <i class="fa-solid fa-stopwatch" aria-hidden="true"></i>
-
                             <div>
                                 <strong id="heroFocusCount">0</strong>
                                 <span data-en="Focus Sessions" data-ar="جلسات التركيز">Focus Sessions</span>
@@ -477,7 +384,6 @@
                         <!-- Tasks Statistics Card -->
                         <div class="hero-tasks-card">
                             <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
-
                             <div>
                                 <strong id="heroTasksCount">0 / 0</strong>
                                 <span data-en="Tasks Completed" data-ar="المهام المكتملة">Tasks Completed</span>
@@ -487,7 +393,6 @@
                         <!-- Goals Statistics Card -->
                         <div class="hero-goals-card">
                             <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
-
                             <div>
                                 <strong id="heroGoalsCount">0</strong>
                                 <span data-en="Active Goals" data-ar="الأهداف النشطة">Active Goals</span>
@@ -505,7 +410,6 @@
                 <div class="stat-card__icon stat-card__icon--blue">
                     <i class="fa-solid fa-list-check" aria-hidden="true"></i>
                 </div>
-
                 <div class="stat-card__content">
                     <span class="stat-card__value">0 / 0</span>
                     <span class="stat-card__label" data-en="Tasks done" data-ar="المهام المنجزة">Tasks done</span>
@@ -518,7 +422,6 @@
                 <div class="stat-card__icon stat-card__icon--indigo">
                     <i class="fa-regular fa-clock" aria-hidden="true"></i>
                 </div>
-
                 <div class="stat-card__content">
                     <span class="stat-card__value">0h 0m</span>
                     <span class="stat-card__label" data-en="Focus today" data-ar="تركيز اليوم">Focus today</span>
@@ -531,7 +434,6 @@
                 <div class="stat-card__icon stat-card__icon--orange">
                     <i class="fa-solid fa-fire" aria-hidden="true"></i>
                 </div>
-
                 <div class="stat-card__content">
                     <span class="stat-card__value">0 days</span>
                     <span class="stat-card__label" data-en="Habit streak" data-ar="سلسلة الاستمرارية">Habit streak</span>
@@ -544,7 +446,6 @@
                 <div class="stat-card__icon stat-card__icon--purple">
                     <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
                 </div>
-
                 <div class="stat-card__content">
                     <span class="stat-card__value">0%</span>
                     <span class="stat-card__label" data-en="Weekly focus goal" data-ar="هدف التركيز الأسبوعي">Weekly focus goal</span>
@@ -571,53 +472,42 @@
                         <div class="card-icon">
                             <i class="icon fa-solid fa-forward-step" aria-hidden="true"></i>
                         </div>
-
                         <span class="card-label" data-en="COMING UP" data-ar="القادم">COMING UP</span>
                     </div>
-
                     <h3 data-i18n="nextUp" data-en="Next Up" data-ar="التالي">Next Up</h3>
-
                     <ul class="task-list" id="dashboardTaskList">
                         <li class="task-item suggested-task" data-suggestion="true">
                             <div class="task-info">
                                 <span class="task-title" data-en="Plan your top 3 priorities" data-ar="حدد أهم 3 أولويات لليوم">Plan your top 3 priorities</span>
-
                                 <span class="task-meta">
                                     <span class="task-badge" data-en="Suggested" data-ar="اقتراح">Suggested</span>
                                 </span>
                             </div>
-
                             <span class="task-tag tag-work">General</span>
                         </li>
-
                         <li class="task-item suggested-task" data-suggestion="true">
                             <div class="task-info">
                                 <span class="task-title" data-en="Organize your workspace" data-ar="رتب مساحة عملك">Organize your workspace</span>
-
                                 <span class="task-meta">
                                     <span class="task-badge" data-en="Suggested" data-ar="اقتراح">Suggested</span>
                                 </span>
                             </div>
-
                             <span class="task-tag tag-dev">Personal</span>
                         </li>
-
                         <li class="task-item suggested-task" data-suggestion="true">
                             <div class="task-info">
                                 <span class="task-title" data-en="Take a short walk" data-ar="اخرج للمشي قليلًا">Take a short walk</span>
-
                                 <span class="task-meta">
                                     <span class="task-badge" data-en="Suggested" data-ar="اقتراح">Suggested</span>
                                 </span>
                             </div>
-
                             <span class="task-tag tag-health">Health</span>
                         </li>
                     </ul>
 
                     <!-- Task Actions -->
                     <div class="task-actions">
-                        <a href="pages/tasks.html" class="card-action-btn card-control-btn primary-card-btn">
+                                                <a href="pages/tasks.html" class="card-action-btn card-control-btn primary-card-btn">
                             <i class="fa-solid fa-plus" aria-hidden="true"></i>
                             <span data-en="Add Task" data-ar="إضافة مهمة">Add Task</span>
                         </a>
@@ -640,7 +530,6 @@
                         <div class="card-icon">
                             <i class="icon fa-solid fa-stopwatch" aria-hidden="true"></i>
                         </div>
-
                         <span class="card-label" data-en="STAY FOCUSED" data-ar="حافظ على تركيزك">STAY FOCUSED</span>
                     </div>
 
@@ -686,7 +575,7 @@
                         </div>
                     </div>
 
-                    <a href="pages/focus.html" class="card-link card-control-btn">
+                    <a href="pages/focus-center.html" class="card-link card-control-btn">
                         <span data-en="Focus Settings" data-ar="إعدادات التركيز">Focus Settings</span>
                         <i class="icon fa-solid fa-arrow-right" aria-hidden="true"></i>
                     </a>
@@ -698,7 +587,6 @@
                         <div class="card-icon">
                             <i class="icon fa-solid fa-repeat" aria-hidden="true"></i>
                         </div>
-
                         <span class="card-label" data-en="BUILD CONSISTENCY" data-ar="حافظ على الاستمرارية">BUILD CONSISTENCY</span>
                     </div>
 
@@ -718,7 +606,6 @@
                         <div class="progress-bar">
                             <div class="progress-fill" id="habitsProgressFill" style="width:0%"></div>
                         </div>
-
                         <span class="progress-count" id="habitsProgressCount">0/0</span>
                     </div>
 
@@ -747,7 +634,6 @@
                         <div class="card-icon">
                             <i class="icon fa-solid fa-calendar-week" aria-hidden="true"></i>
                         </div>
-
                         <span class="card-label" data-en="YOUR PROGRESS" data-ar="تقدمك">YOUR PROGRESS</span>
                     </div>
 
@@ -762,37 +648,51 @@
                     <!-- Weekly Chart -->
                     <div class="week-chart" id="weekBarChart">
                         <div class="chart-col">
-                            <div class="bar-track"><div class="bar-fill" data-day="monday" style="height:0%"></div></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-day="monday" style="height:0%"></div>
+                            </div>
                             <span class="day-label" data-en="M" data-ar="ن">M</span>
                         </div>
 
                         <div class="chart-col">
-                            <div class="bar-track"><div class="bar-fill" data-day="tuesday" style="height:0%"></div></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-day="tuesday" style="height:0%"></div>
+                            </div>
                             <span class="day-label" data-en="T" data-ar="ث">T</span>
                         </div>
 
                         <div class="chart-col">
-                            <div class="bar-track"><div class="bar-fill" data-day="wednesday" style="height:0%"></div></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-day="wednesday" style="height:0%"></div>
+                            </div>
                             <span class="day-label" data-en="W" data-ar="ر">W</span>
                         </div>
 
                         <div class="chart-col">
-                            <div class="bar-track"><div class="bar-fill" data-day="thursday" style="height:0%"></div></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-day="thursday" style="height:0%"></div>
+                            </div>
                             <span class="day-label" data-en="T" data-ar="خ">T</span>
                         </div>
 
                         <div class="chart-col">
-                            <div class="bar-track"><div class="bar-fill" data-day="friday" style="height:0%"></div></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-day="friday" style="height:0%"></div>
+                            </div>
                             <span class="day-label" data-en="F" data-ar="ج">F</span>
                         </div>
 
                         <div class="chart-col">
-                            <div class="bar-track"><div class="bar-fill" data-day="saturday" style="height:0%"></div></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-day="saturday" style="height:0%"></div>
+                            </div>
                             <span class="day-label" data-en="S" data-ar="س">S</span>
                         </div>
 
                         <div class="chart-col">
-                            <div class="bar-track"><div class="bar-fill" data-day="sunday" style="height:0%"></div></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-day="sunday" style="height:0%"></div>
+                            </div>
                             <span class="day-label" data-en="S" data-ar="ح">S</span>
                         </div>
                     </div>
@@ -810,7 +710,7 @@
                         </div>
                     </div>
 
-                    <a href="pages/statistics.html" class="card-link card-control-btn">
+                    <a href="pages/insights.html" class="card-link card-control-btn">
                         <span data-en="View Full Statistics" data-ar="عرض الإحصائيات كاملة">View Full Statistics</span>
                         <i class="icon fa-solid fa-arrow-right" aria-hidden="true"></i>
                     </a>
@@ -822,7 +722,6 @@
                         <div class="card-icon">
                             <i class="icon fa-solid fa-quote-left" aria-hidden="true"></i>
                         </div>
-
                         <span class="card-label" data-en="DAILY INSPIRATION" data-ar="إلهام يومي">DAILY INSPIRATION</span>
                     </div>
 
@@ -860,7 +759,6 @@
                         <div class="card-icon">
                             <i class="icon fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
                         </div>
-
                         <span class="card-label" data-en="A LITTLE GUIDANCE" data-ar="نصيحة صغيرة">A LITTLE GUIDANCE</span>
                     </div>
 
