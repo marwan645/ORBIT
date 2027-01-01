@@ -1,4 +1,3 @@
-
 // ORBIT - Navigation Management
 
 export function initNavigation() {
